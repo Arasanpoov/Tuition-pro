@@ -1,0 +1,38 @@
+.carousel-img {
+  height: 90vh;
+  background-size: cover;
+  background-position: fill;
+  position: relative;
+}
+
+.img1 {
+  background-image: url('/images/back-img-3.jpg');
+}
+
+.img2 {
+  background-image: url('/images/back-img-2.jpg');
+}
+
+.img3 {
+  background-image: url('/images/back-img-1.jpg');
+}
+
+.overlay-text {
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  /* color: white; */
+  text-shadow: 2px 2px 10px #000;
+}
+.dd{
+    font-size: 25px;
+}
+.ab{
+    font-size: 60px;
+}
+.image-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}

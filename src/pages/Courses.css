@@ -1,0 +1,37 @@
+.custom-card {
+  min-height: 250px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+}
+
+.text-section {
+  max-width: 60%;
+}
+
+.image-wrapper {
+  width: 120px;
+  height: 120px;
+  background-color: white;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.course-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.circle-img {
+  border-radius: 50%;
+}
+
+.rounded-img {
+  border-radius: 12px;
+}
